@@ -1,0 +1,180 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>竞赛进度与成果</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://cdn.tailwindcss.com"></script><style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
+        
+        body {width: 1280px; min-height: 720px; overflow: hidden; font-family: 'Noto Sans SC', sans-serif;
+            margin: 0;
+            padding: 0;}
+        
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            background: linear-gradient(135deg, #1a2a3a 0%, #0f172a 100%);
+            color: white;
+        }
+        
+        .title {
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        .achievement-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-left: 4px solid #4169E1;
+            transition: all 0.3s ease;
+        }
+        
+        .achievement-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        
+        .icon-container {
+            background-color: rgba(65, 105, 225, 0.2);
+        }
+        
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, #4169E1, transparent);
+        }
+        
+        .timeline-node {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background-color: #4169E1;
+            position: relative;
+            z-index: 2;
+        }
+        
+        .timeline-line {
+            height: 3px;
+            background: linear-gradient(90deg, #4169E1, #63b3ed);
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            z-index: 1;
+        }
+        
+        .future-node {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            border: 2px solid rgba(65, 105, 225, 0.5);
+            background-color: transparent;
+            position: relative;
+            z-index: 2;
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+</head>
+<body>
+<div class="slide flex flex-col" style=" overflow: hidden;">
+<!-- Header with title -->
+<div class="px-16 pt-12 pb-6">
+<h1 class="title text-5xl mb-2">竞赛进度与成果</h1>
+<div class="divider w-1/3 mb-6"></div>
+</div>
+<!-- Main content area -->
+<div class="flex-1 px-16 flex flex-col">
+<!-- Timeline section -->
+<div class="mb-8 relative">
+<div class="flex items-center justify-between mb-2">
+<div class="text-xl font-semibold text-blue-300">项目历程</div>
+<div class="text-xl font-semibold text-gray-400">未来计划</div>
+</div>
+<div class="flex items-center justify-between relative h-24">
+<!-- Past timeline -->
+<div class="timeline-line w-3/5 left-16"></div>
+<!-- Current achievement -->
+<div class="timeline-node flex-shrink-0 z-10"></div>
+<div class="absolute left-16 -top-12 text-center w-64">
+<div class="text-lg font-medium text-blue-300">星瀚杯全国大学生AI智能体大赛</div>
+<div class="text-sm text-gray-300">已入围复赛</div>
+</div>
+<!-- Future plans -->
+<div class="future-node flex-shrink-0 ml-auto z-10"></div>
+<div class="absolute right-16 -top-12 text-center w-64">
+<div class="text-lg font-medium text-blue-300">市创项目</div>
+<div class="text-sm text-gray-300">计划投递</div>
+</div>
+<div class="future-node flex-shrink-0 ml-8 z-10"></div>
+<div class="absolute right-16 top-8 text-center w-64">
+<div class="text-lg font-medium text-blue-300">中国大学生文科计算机设计大赛</div>
+<div class="text-sm text-gray-300">计划投递</div>
+</div>
+</div>
+</div>
+<!-- Achievement details -->
+<div class="grid grid-cols-2 gap-6 mb-6">
+<!-- Current achievements -->
+<div class="achievement-card p-5 rounded-r-lg">
+<div class="flex items-center mb-3">
+<div class="icon-container p-3 rounded-full mr-4">
+<i class="fas fa-trophy text-2xl text-yellow-400"></i>
+</div>
+<h3 class="text-xl font-semibold">当前成果</h3>
+</div>
+<ul class="list-disc list-inside text-gray-300 space-y-2 pl-2">
+<li>成功入围星瀚杯AI智能体大赛复赛</li>
+<li>完成数字法庭智能体系统原型开发</li>
+<li>构建多智能体协作框架与案例库</li>
+</ul>
+</div>
+<!-- Guidance team -->
+<div class="achievement-card p-5 rounded-r-lg">
+<div class="flex items-center mb-3">
+<div class="icon-container p-3 rounded-full mr-4">
+<i class="fas fa-users-cog text-2xl text-blue-400"></i>
+</div>
+<h3 class="text-xl font-semibold">指导团队</h3>
+</div>
+<ul class="list-disc list-inside text-gray-300 space-y-2 pl-2">
+<li>指导教师具备AI与法学跨学科背景</li>
+<li>提供专业法律逻辑指导与技术实现支持</li>
+<li>协助项目优化与竞赛准备</li>
+</ul>
+</div>
+</div>
+<!-- Key milestones -->
+<div class="bg-gradient-to-r from-blue-900 to-indigo-900 rounded-lg p-4">
+<div class="flex items-center mb-2">
+<i class="fas fa-flag-checkered text-xl text-blue-300 mr-3"></i>
+<h3 class="text-lg font-medium">关键里程碑</h3>
+</div>
+<div class="flex justify-between text-sm">
+<div class="text-center">
+<div class="text-blue-300 font-medium">项目启动</div>
+<div class="text-gray-400">2023年春季</div>
+</div>
+<div class="text-center">
+<div class="text-blue-300 font-medium">初赛完成</div>
+<div class="text-gray-400">2023年夏季</div>
+</div>
+<div class="text-center">
+<div class="text-blue-300 font-medium">复赛准备</div>
+<div class="text-gray-400">2023年秋季</div>
+</div>
+<div class="text-center">
+<div class="text-blue-300 font-medium">市创申报</div>
+<div class="text-gray-400">2024年春季</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer with page number -->
+<div class="absolute bottom-4 right-6 text-sm text-gray-400" style="visibility: hidden;">
+            14 / 17
+        </div>
+</div>
+
+</body></html>

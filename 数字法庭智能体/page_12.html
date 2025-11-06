@@ -1,0 +1,212 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>企业法务端应用</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com"></script><style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&display=swap');
+        body {width: 1280px; min-height: 720px; overflow: hidden; font-family: 'Noto Sans SC', sans-serif;
+            margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            background: linear-gradient(135deg, #1a2a3a 0%, #0f172a 100%);
+            color: white;
+        }
+        .title {
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .app-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-left: 4px solid #4169E1;
+            transition: all 0.3s ease;
+        }
+        .app-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .icon-container {
+            background-color: rgba(65, 105, 225, 0.2);
+        }
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, #4169E1, transparent);
+        }
+        .company-bg {
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            right: 50px;
+            bottom: 50px;
+            opacity: 0.1;
+            border-radius: 10px;
+            background: linear-gradient(45deg, #4169E1, #8a2be2);
+            transform: perspective(500px) rotateX(30deg) translateY(50px);
+            box-shadow: 0 20px 40px rgba(65, 105, 225, 0.3);
+        }
+        .window {
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 4px;
+        }
+        .desktop {
+            background-color: rgba(65, 105, 225, 0.1);
+            border-radius: 8px;
+        }
+        .digital-court {
+            background-color: rgba(65, 105, 225, 0.2);
+            border-radius: 8px;
+            border: 1px solid rgba(65, 105, 225, 0.4);
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+</head>
+<body>
+<div class="slide flex flex-col" style=" overflow: hidden;">
+<!-- Header with title -->
+<div class="px-16 pt-12 pb-6">
+<h1 class="title text-5xl mb-2">企业法务端应用</h1>
+<div class="divider w-1/3 mb-6"></div>
+</div>
+<!-- Main content area -->
+<div class="flex flex-1 px-16">
+<!-- Left side - Application cards -->
+<div class="w-1/2 flex flex-col justify-center space-y-5">
+<!-- App 1 -->
+<div class="app-card p-4 rounded-r-lg flex items-center">
+<div class="icon-container p-3 rounded-full mr-4">
+<i class="fas fa-graduation-cap text-2xl text-blue-400"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-1">法务人员出庭应诉训练</h3>
+<p class="text-gray-300">提供模拟法庭环境，提升应诉能力与实战经验</p>
+</div>
+</div>
+<!-- App 2 -->
+<div class="app-card p-4 rounded-r-lg flex items-center">
+<div class="icon-container p-3 rounded-full mr-4">
+<i class="fas fa-users-cog text-2xl text-blue-400"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-1">律师团队方案推演</h3>
+<p class="text-gray-300">模拟不同律师视角，预演辩论策略与应对方案</p>
+</div>
+</div>
+<!-- App 3 -->
+<div class="app-card p-4 rounded-r-lg flex items-center">
+<div class="icon-container p-3 rounded-full mr-4">
+<i class="fas fa-shield-alt text-2xl text-blue-400"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-1">内部合规演练与风险评估</h3>
+<p class="text-gray-300">模拟合规审查流程，提前发现潜在风险点</p>
+</div>
+</div>
+<!-- App 4 -->
+<div class="app-card p-4 rounded-r-lg flex items-center">
+<div class="icon-container p-3 rounded-full mr-4">
+<i class="fas fa-chart-line text-2xl text-blue-400"></i>
+</div>
+<div>
+<h3 class="text-xl font-semibold mb-1">快速沟通外部律师，降低成本</h3>
+<p class="text-gray-300">提高内部法务与外部律师协作效率，节约成本</p>
+</div>
+</div>
+</div>
+<!-- Right side - Visual representation -->
+<div class="w-1/2 relative flex items-center justify-center">
+<!-- Enterprise desktop visualization -->
+<div class="relative w-5/6 h-5/6">
+<!-- Desktop interface mockup -->
+<div class="desktop p-4 h-full flex flex-col">
+<!-- Title bar -->
+<div class="window w-full p-2 mb-4 flex items-center justify-between">
+<div class="flex items-center">
+<i class="fas fa-window-restore text-blue-400 mr-2"></i>
+<span class="text-sm">企业法务智能系统</span>
+</div>
+<i class="fas fa-minimize text-gray-400 text-sm"></i>
+</div>
+<!-- Main content -->
+<div class="flex-1 flex">
+<!-- Sidebar -->
+<div class="w-1/4 pr-2">
+<div class="window p-3 h-full">
+<h4 class="text-sm font-bold mb-3 text-blue-300">功能菜单</h4>
+<ul class="text-sm space-y-3">
+<li class="flex items-center">
+<i class="fas fa-gavel text-blue-400 mr-2"></i>
+<span>数字法庭</span>
+</li>
+<li class="flex items-center">
+<i class="fas fa-graduation-cap text-blue-400 mr-2"></i>
+<span>法务培训</span>
+</li>
+<li class="flex items-center">
+<i class="fas fa-shield-alt text-blue-400 mr-2"></i>
+<span>合规演练</span>
+</li>
+<li class="flex items-center">
+<i class="fas fa-users text-blue-400 mr-2"></i>
+<span>律师团队</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Main area -->
+<div class="w-3/4">
+<div class="digital-court p-4 h-full">
+<div class="flex justify-between items-center mb-4">
+<h4 class="text-lg font-bold">沪西区人民法院 - 模拟案件</h4>
+<div class="flex space-x-2">
+<i class="fas fa-video text-gray-400"></i>
+<i class="fas fa-microphone text-gray-400"></i>
+<i class="fas fa-ellipsis-v text-gray-400"></i>
+</div>
+</div>
+<div class="space-y-3">
+<div class="flex items-start">
+<div class="w-8 h-8 rounded-full bg-blue-500 flex items-center justify-center mr-3 flex-shrink-0">
+<i class="fas fa-user-tie text-sm"></i>
+</div>
+<div class="window p-2 flex-1">
+<p class="text-sm">原告律师：伯乐公司通过爬虫技术抓取数据并商业化使用，违背平台目的，构成不正当竞争。</p>
+</div>
+</div>
+<div class="flex items-start">
+<div class="w-8 h-8 rounded-full bg-red-500 flex items-center justify-center mr-3 flex-shrink-0">
+<i class="fas fa-user-tie text-sm"></i>
+</div>
+<div class="window p-2 flex-1">
+<p class="text-sm">被告律师：伯乐公司仅获取用户主动公开的信息，严格遵守robots协议，未破坏平台运行。</p>
+</div>
+</div>
+<div class="flex justify-center mt-4">
+<div class="bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-bold">
+<i class="fas fa-robot mr-2"></i>
+                                        AI法官正在分析案件...
+                                    </div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Decorative elements -->
+<div class="company-bg"></div>
+</div>
+</div>
+<!-- Footer with page number -->
+<div class="absolute bottom-4 right-6 text-sm text-gray-400" style="visibility: hidden;">
+            12 / 17
+        </div>
+</div>
+
+</body></html>

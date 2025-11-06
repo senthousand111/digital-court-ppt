@@ -1,0 +1,133 @@
+<!DOCTYPE html><html lang="zh-CN"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>我们的解决方案</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://cdn.tailwindcss.com"></script><style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700&display=swap');
+        body {width: 1280px; min-height: 720px; overflow: hidden; font-family: 'Noto Sans SC', sans-serif;
+            margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+            background: linear-gradient(135deg, #1a2a3a 0%, #0f172a 100%);
+            color: white;
+        }
+        .title {
+            font-weight: 700;
+            text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+        }
+        .solution-card {
+            background-color: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(5px);
+            border-radius: 12px;
+            transition: all 0.3s ease;
+        }
+        .solution-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .icon-circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: rgba(65, 105, 225, 0.2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .divider {
+            height: 3px;
+            background: linear-gradient(90deg, #4169E1, transparent);
+        }
+        .benefit-item {
+            background-color: rgba(255, 255, 255, 0.05);
+            border-left: 3px solid #4169E1;
+            transition: all 0.3s ease;
+        }
+        .benefit-item:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+        .pulse-animation {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(65, 105, 225, 0.4);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(65, 105, 225, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(65, 105, 225, 0);
+            }
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+</head>
+<body>
+<div class="slide flex flex-col" style=" overflow: hidden;">
+<!-- Header with title -->
+<div class="px-16 pt-12 pb-6">
+<h1 class="title text-5xl mb-2">我们的解决方案</h1>
+<div class="divider w-1/3 mb-6"></div>
+</div>
+<!-- Main content area -->
+<div class="flex-1 px-16 flex flex-col items-center">
+<!-- Central solution concept -->
+<div class="solution-card p-6 w-4/5 mb-8 flex items-center">
+<div class="icon-circle pulse-animation mr-6">
+<i class="fas fa-gavel text-4xl text-blue-400"></i>
+</div>
+<div>
+<h2 class="text-3xl font-bold mb-2 text-blue-200">打造永远开着的数字法庭</h2>
+<p class="text-xl text-gray-300">让学生随时都能进去练习、辩论、推演、复盘</p>
+</div>
+</div>
+<!-- Benefits in circular layout -->
+<div class="flex justify-around w-full">
+<div class="benefit-item p-4 w-64 rounded-lg flex flex-col items-center text-center">
+<div class="icon-circle mb-4">
+<i class="fas fa-clock text-3xl text-blue-400"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">24/7 全天候可用</h3>
+<p class="text-gray-300">突破时间空间限制，随时进入数字法庭</p>
+</div>
+<div class="benefit-item p-4 w-64 rounded-lg flex flex-col items-center text-center">
+<div class="icon-circle mb-4">
+<i class="fas fa-users text-3xl text-blue-400"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">多角色模拟体验</h3>
+<p class="text-gray-300">法官、律师、书记员，全方位沉浸式训练</p>
+</div>
+<div class="benefit-item p-4 w-64 rounded-lg flex flex-col items-center text-center">
+<div class="icon-circle mb-4">
+<i class="fas fa-chart-line text-3xl text-blue-400"></i>
+</div>
+<h3 class="text-xl font-semibold mb-2">智能分析与反馈</h3>
+<p class="text-gray-300">自动记录、分析辩论要点与法律依据</p>
+</div>
+</div>
+</div>
+<!-- Court visual element at bottom -->
+<div class="absolute bottom-0 w-full h-16 bg-gradient-to-r from-blue-900 to-purple-900 opacity-30 flex justify-center items-center">
+<div class="flex items-center space-x-8">
+<i class="fas fa-balance-scale text-2xl text-blue-300"></i>
+<i class="fas fa-laptop-code text-2xl text-blue-300"></i>
+<i class="fas fa-comment-alt text-2xl text-blue-300"></i>
+<i class="fas fa-file-alt text-2xl text-blue-300"></i>
+</div>
+</div>
+<!-- Footer with page number -->
+<div class="absolute bottom-4 right-6 text-sm text-gray-400" style="visibility: hidden;">
+            3 / 17
+        </div>
+</div>
+
+</body></html>
